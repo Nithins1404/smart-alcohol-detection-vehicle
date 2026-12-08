@@ -1,0 +1,6 @@
+# Arduino / editor files
+build/
+*.bin
+*.elf
+.vscode/
+.DS_Store
